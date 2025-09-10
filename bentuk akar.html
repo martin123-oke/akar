@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+```html
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soal-soal Akar Kuadrat Kelas 10 SMA</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .rumus-container {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .rumus-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .rumus-content {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .rumus-item {
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 10px;
+            min-width: 200px;
+        }
+
+        .soal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .soal-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .soal-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .soal-number {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #ffeb3b;
+        }
+
+        .soal-text {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .penyelesaian {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid #ffeb3b;
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 15px;
+        }
+
+        .penyelesaian-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #ffeb3b;
+        }
+
+        .math-formula {
+            font-size: 1.1rem;
+            margin: 10px 0;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .soal-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .rumus-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Soal-soal Akar Kuadrat</h1>
+            <p class="subtitle">Kelas 10 SMA - Matematika Wajib</p>
+        </header>
+
+        <div class="rumus-container">
+            <h2 class="rumus-title">Rumus Umum Akar Kuadrat</h2>
+            <div class="rumus-content">
+                <div class="rumus-item">
+                    <p>\(\sqrt{a} \times \sqrt{b} = \sqrt{ab}\)</p>
+                    <p>Kali akar</p>
+                </div>
+                <div class="rumus-item">
+                    <p>\(\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}}\)</p>
+                    <p>Pembagian akar</p>
+                </div>
+                <div class="rumus-item">
+                    <p>\((\sqrt{a})^2 = a\)</p>
+                    <p>Akar kuadrat dari kuadrat</p>
+                </div>
+                <div class="rumus-item">
+                    <p>\(\sqrt{a^2} = |a|\)</p>
+                    <p>Kuadrat dari akar</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="soal-grid">
+            <!-- Soal 1 -->
+            <div class="soal-card">
+                <div class="soal-number">1.</div>
+                <div class="soal-text">Hitung nilai dari \(\sqrt{144}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{144} = 12\) karena \(12^2 = 144\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 2 -->
+            <div class="soal-card">
+                <div class="soal-number">2.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{50}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{50} = \sqrt{25 \times 2} = \sqrt{25} \times \sqrt{2} = 5\sqrt{2}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 3 -->
+            <div class="soal-card">
+                <div class="soal-number">3.</div>
+                <div class="soal-text">Hitung \(\sqrt{27} + \sqrt{12}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{27} + \sqrt{12} = \sqrt{9 \times 3} + \sqrt{4 \times 3} = 3\sqrt{3} + 2\sqrt{3} = 5\sqrt{3}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 4 -->
+            <div class="soal-card">
+                <div class="soal-number">4.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{180}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{180} = \sqrt{36 \times 5} = \sqrt{36} \times \sqrt{5} = 6\sqrt{5}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 5 -->
+            <div class="soal-card">
+                <div class="soal-number">5.</div>
+                <div class="soal-text">Hitung \(\sqrt{48} - \sqrt{27}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{48} - \sqrt{27} = \sqrt{16 \times 3} - \sqrt{9 \times 3} = 4\sqrt{3} - 3\sqrt{3} = \sqrt{3}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 6 -->
+            <div class="soal-card">
+                <div class="soal-number">6.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{\frac{25}{49}}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{\frac{25}{49}} = \frac{\sqrt{25}}{\sqrt{49}} = \frac{5}{7}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 7 -->
+            <div class="soal-card">
+                <div class="soal-number">7.</div>
+                <div class="soal-text">Hitung \(\sqrt{72} \times \sqrt{2}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{72} \times \sqrt{2} = \sqrt{72 \times 2} = \sqrt{144} = 12\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 8 -->
+            <div class="soal-card">
+                <div class="soal-number">8.</div>
+                <div class="soal-text">Sederhanakan \(\frac{\sqrt{98}}{\sqrt{2}}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\frac{\sqrt{98}}{\sqrt{2}} = \sqrt{\frac{98}{2}} = \sqrt{49} = 7\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 9 -->
+            <div class="soal-card">
+                <div class="soal-number">9.</div>
+                <div class="soal-text">Hitung \((\sqrt{3} + \sqrt{2})(\sqrt{3} - \sqrt{2})\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\((\sqrt{3} + \sqrt{2})(\sqrt{3} - \sqrt{2}) = (\sqrt{3})^2 - (\sqrt{2})^2 = 3 - 2 = 1\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 10 -->
+            <div class="soal-card">
+                <div class="soal-number">10.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{125} + \sqrt{80}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{125} + \sqrt{80} = \sqrt{25 \times 5} + \sqrt{16 \times 5} = 5\sqrt{5} + 4\sqrt{5} = 9\sqrt{5}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 11 -->
+            <div class="soal-card">
+                <div class="soal-number">11.</div>
+                <div class="soal-text">Hitung \(\sqrt{288} \div \sqrt{2}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{288} \div \sqrt{2} = \sqrt{\frac{288}{2}} = \sqrt{144} = 12\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 12 -->
+            <div class="soal-card">
+                <div class="soal-number">12.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{500}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{500} = \sqrt{100 \times 5} = \sqrt{100} \times \sqrt{5} = 10\sqrt{5}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 13 -->
+            <div class="soal-card">
+                <div class="soal-number">13.</div>
+                <div class="soal-text">Hitung \(\sqrt{45} + \sqrt{20}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{45} + \sqrt{20} = \sqrt{9 \times 5} + \sqrt{4 \times 5} = 3\sqrt{5} + 2\sqrt{5} = 5\sqrt{5}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 14 -->
+            <div class="soal-card">
+                <div class="soal-number">14.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{\frac{18}{50}}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{\frac{18}{50}} = \sqrt{\frac{9}{25}} = \frac{\sqrt{9}}{\sqrt{25}} = \frac{3}{5}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 15 -->
+            <div class="soal-card">
+                <div class="soal-number">15.</div>
+                <div class="soal-text">Hitung \(\sqrt{32} \times \sqrt{8}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{32} \times \sqrt{8} = \sqrt{32 \times 8} = \sqrt{256} = 16\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 16 -->
+            <div class="soal-card">
+                <div class="soal-number">16.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{108} - \sqrt{27}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{108} - \sqrt{27} = \sqrt{36 \times 3} - \sqrt{9 \times 3} = 6\sqrt{3} - 3\sqrt{3} = 3\sqrt{3}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 17 -->
+            <div class="soal-card">
+                <div class="soal-number">17.</div>
+                <div class="soal-text">Hitung \(\sqrt{75} + \sqrt{12}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{75} + \sqrt{12} = \sqrt{25 \times 3} + \sqrt{4 \times 3} = 5\sqrt{3} + 2\sqrt{3} = 7\sqrt{3}\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 18 -->
+            <div class="soal-card">
+                <div class="soal-number">18.</div>
+                <div class="soal-text">Sederhanakan \(\frac{\sqrt{54}}{\sqrt{6}}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\frac{\sqrt{54}}{\sqrt{6}} = \sqrt{\frac{54}{6}} = \sqrt{9} = 3\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 19 -->
+            <div class="soal-card">
+                <div class="soal-number">19.</div>
+                <div class="soal-text">Hitung \((\sqrt{7} + \sqrt{5})(\sqrt{7} - \sqrt{5})\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\((\sqrt{7} + \sqrt{5})(\sqrt{7} - \sqrt{5}) = (\sqrt{7})^2 - (\sqrt{5})^2 = 7 - 5 = 2\)</p>
+                </div>
+            </div>
+
+            <!-- Soal 20 -->
+            <div class="soal-card">
+                <div class="soal-number">20.</div>
+                <div class="soal-text">Sederhanakan \(\sqrt{128} + \sqrt{50}\).</div>
+                <div class="penyelesaian">
+                    <div class="penyelesaian-title">Penyelesaian:</div>
+                    <p>\(\sqrt{128} + \sqrt{50} = \sqrt{64 \times 2} + \sqrt{25 \times 2} = 8\sqrt{2} + 5\sqrt{2} = 13\sqrt{2}\)</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Belajar Matematika SMA (Martin Bernard) - Semoga Bermanfaat!</p>
+        </footer>
+    </div>
+
+    <script>
+        // Inisialisasi MathJax
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+</body>
+</html>
